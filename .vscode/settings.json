@@ -1,0 +1,5 @@
+{
+    "chatgpt.openOnStartup": true,
+    "github.gitProtocol": "https",
+    "editor.defaultFormatter": "openai.chatgpt"
+}
